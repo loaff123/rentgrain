@@ -1,6 +1,6 @@
 # RentGrain
 
-[简体中文](#简体中文)
+[Open RentGrain](https://loaff123.github.io/rentgrain/) · [简体中文](#简体中文)
 
 Four people share a $1,200 rental. One split charges $268.75, $338.75, $303.75 and $288.75. Given the [four sets of valuations](examples/terrace.json), nobody would gain by switching rooms at those prices. Two room assignments tie. Both leave every tenant at least $21.25 of net value.
 
