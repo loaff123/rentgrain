@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123e36">
+<title>RentGrain · Room and rent planner</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<header><div class="wrap line">
+  <div class="logo"><svg aria-hidden="true" viewBox="0 0 38 38" width="34" height="34"><path fill="currentColor" d="M0 0H23V13H0ZM26 0H38V25H26ZM0 16H12V38H0ZM15 16H23V25H15ZM15 28H38V38H15Z"/></svg>RentGrain</div>
+  <div class="tools"><span id="local"></span><button id="lang" lang="zh-Hans">简体中文</button></div>
+</div></header>
+<main class="wrap">
+  <div class="line heading"><div><h1 id="title"></h1><p id="intro"></p></div>
+    <div class="tools"><select id="sample" aria-label="Case"></select><button class="primary" id="edit"></button></div>
+  </div>
+  <div id="status" role="status"></div>
+  <div id="work" hidden>
+    <div id="metrics"></div>
+    <div id="message"></div>
+    <section id="plan">
+      <div class="line"><h2 id="allocation"></h2><div class="tools"><label id="tie" for="option"></label><select id="option"></select></div></div>
+      <p id="cardHint"></p>
+      <div id="cards"></div>
+      <div id="detail">
+        <article><h2 id="compare"></h2><p id="hint"></p><div id="gains" role="region" aria-labelledby="compare"></div><p id="legend"></p></article>
+        <article class="try"><h2 id="tenant"></h2><div id="limits"></div>
+          <form id="try"><label id="prompt" for="price"></label><div class="tools"><input id="price" inputmode="decimal" maxlength="10" required><button class="primary" id="test"></button></div></form>
+          <div id="offers" aria-live="polite"></div>
+        </article>
+      </div>
+    </section>
+    <div id="downloads" class="tools"><button id="save"></button><button id="report"></button><button id="source"></button></div>
+    <details><summary id="how"></summary><p id="model"></p></details>
+    <footer id="footer"></footer>
+  </div>
+</main>
+<dialog aria-labelledby="dialogtitle"><div class="line"><h2 id="dialogtitle"></h2><button id="cancel">×</button></div>
+  <p id="instructions"></p>
+  <form id="editor"><div class="tools">
+    <label><span id="total"></span><input id="rent" inputmode="decimal" maxlength="10" required></label>
+    <label><span id="count"></span><select id="size"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+  </div><div id="rows"></div><div id="error" role="alert"></div><button class="primary" id="run"></button></form>
+</dialog>
+<script type="module" src="./app.mjs"></script>
+</html>

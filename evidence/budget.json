@@ -1,0 +1,239 @@
+{
+  "input": {
+    "rent": 100000,
+    "caps": [
+      60000,
+      60000
+    ],
+    "values": [
+      [
+        80000,
+        20000
+      ],
+      [
+        80000,
+        20000
+      ]
+    ]
+  },
+  "solution": {
+    "shortfall": 0,
+    "envy": 40000,
+    "floor": -20000,
+    "choices": [
+      {
+        "rooms": [
+          0,
+          1
+        ],
+        "prices": [
+          60000,
+          40000
+        ]
+      },
+      {
+        "rooms": [
+          1,
+          0
+        ],
+        "prices": [
+          60000,
+          40000
+        ]
+      }
+    ],
+    "uplift": 20000,
+    "witness": {
+      "rooms": [
+        0,
+        1
+      ],
+      "prices": [
+        80000,
+        20000
+      ]
+    },
+    "continuousAtCaps": false,
+    "continuousWithoutCaps": true
+  },
+  "view": {
+    "index": 0,
+    "person": 0,
+    "cents": null,
+    "allocation": {
+      "rooms": [
+        0,
+        1
+      ],
+      "prices": [
+        60000,
+        40000
+      ],
+      "people": [
+        {
+          "room": 0,
+          "price": 60000,
+          "surplus": 20000,
+          "gains": [
+            0,
+            -40000
+          ],
+          "envy": 0
+        },
+        {
+          "room": 1,
+          "price": 40000,
+          "surplus": -20000,
+          "gains": [
+            40000,
+            0
+          ],
+          "envy": 40000
+        }
+      ],
+      "envy": 40000,
+      "floor": -20000
+    },
+    "strict": [
+      {
+        "rooms": [
+          0,
+          1
+        ],
+        "prices": [
+          60000,
+          40000
+        ],
+        "people": [
+          {
+            "room": 0,
+            "price": 60000,
+            "surplus": 20000,
+            "gains": [
+              0,
+              -40000
+            ],
+            "envy": 0
+          },
+          {
+            "room": 1,
+            "price": 40000,
+            "surplus": -20000,
+            "gains": [
+              40000,
+              0
+            ],
+            "envy": 40000
+          }
+        ],
+        "envy": 40000,
+        "floor": -20000
+      },
+      {
+        "rooms": [
+          0,
+          1
+        ],
+        "prices": [
+          60000,
+          40000
+        ],
+        "people": [
+          {
+            "room": 0,
+            "price": 60000,
+            "surplus": 20000,
+            "gains": [
+              0,
+              -40000
+            ],
+            "envy": 0
+          },
+          {
+            "room": 1,
+            "price": 40000,
+            "surplus": -20000,
+            "gains": [
+              40000,
+              0
+            ],
+            "envy": 40000
+          }
+        ],
+        "envy": 40000,
+        "floor": -20000
+      }
+    ],
+    "relaxed": [
+      {
+        "rooms": [
+          0,
+          1
+        ],
+        "prices": [
+          60000,
+          40000
+        ],
+        "people": [
+          {
+            "room": 0,
+            "price": 60000,
+            "surplus": 20000,
+            "gains": [
+              0,
+              -40000
+            ],
+            "envy": 0
+          },
+          {
+            "room": 1,
+            "price": 40000,
+            "surplus": -20000,
+            "gains": [
+              40000,
+              0
+            ],
+            "envy": 40000
+          }
+        ],
+        "envy": 40000,
+        "floor": -20000
+      },
+      {
+        "rooms": [
+          0,
+          1
+        ],
+        "prices": [
+          60000,
+          40000
+        ],
+        "people": [
+          {
+            "room": 0,
+            "price": 60000,
+            "surplus": 20000,
+            "gains": [
+              0,
+              -40000
+            ],
+            "envy": 0
+          },
+          {
+            "room": 1,
+            "price": 40000,
+            "surplus": -20000,
+            "gains": [
+              40000,
+              0
+            ],
+            "envy": 40000
+          }
+        ],
+        "envy": 40000,
+        "floor": -20000
+      }
+    ],
+    "offers": []
+  }
+}

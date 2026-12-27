@@ -1,0 +1,317 @@
+{
+  "input": {
+    "rent": 100000,
+    "caps": [
+      40000,
+      40000,
+      40000
+    ],
+    "values": [
+      [
+        40000,
+        40000,
+        20000
+      ],
+      [
+        20000,
+        40000,
+        40000
+      ],
+      [
+        40000,
+        20000,
+        40000
+      ]
+    ]
+  },
+  "solution": {
+    "shortfall": 0,
+    "envy": 1,
+    "floor": 6666,
+    "choices": [
+      {
+        "rooms": [
+          0,
+          1,
+          2
+        ],
+        "prices": [
+          33334,
+          33333,
+          33333
+        ]
+      },
+      {
+        "rooms": [
+          1,
+          2,
+          0
+        ],
+        "prices": [
+          33334,
+          33333,
+          33333
+        ]
+      }
+    ],
+    "uplift": null,
+    "witness": null,
+    "continuousAtCaps": true,
+    "continuousWithoutCaps": true
+  },
+  "view": {
+    "index": 0,
+    "person": 0,
+    "cents": null,
+    "allocation": {
+      "rooms": [
+        0,
+        1,
+        2
+      ],
+      "prices": [
+        33334,
+        33333,
+        33333
+      ],
+      "people": [
+        {
+          "room": 0,
+          "price": 33334,
+          "surplus": 6666,
+          "gains": [
+            0,
+            1,
+            -19999
+          ],
+          "envy": 1
+        },
+        {
+          "room": 1,
+          "price": 33333,
+          "surplus": 6667,
+          "gains": [
+            -20001,
+            0,
+            0
+          ],
+          "envy": 0
+        },
+        {
+          "room": 2,
+          "price": 33333,
+          "surplus": 6667,
+          "gains": [
+            -1,
+            -20000,
+            0
+          ],
+          "envy": 0
+        }
+      ],
+      "envy": 1,
+      "floor": 6666
+    },
+    "strict": [
+      {
+        "rooms": [
+          0,
+          1,
+          2
+        ],
+        "prices": [
+          33333,
+          33334,
+          33333
+        ],
+        "people": [
+          {
+            "room": 0,
+            "price": 33333,
+            "surplus": 6667,
+            "gains": [
+              0,
+              -1,
+              -20000
+            ],
+            "envy": 0
+          },
+          {
+            "room": 1,
+            "price": 33334,
+            "surplus": 6666,
+            "gains": [
+              -19999,
+              0,
+              1
+            ],
+            "envy": 1
+          },
+          {
+            "room": 2,
+            "price": 33333,
+            "surplus": 6667,
+            "gains": [
+              0,
+              -20001,
+              0
+            ],
+            "envy": 0
+          }
+        ],
+        "envy": 1,
+        "floor": 6666
+      },
+      {
+        "rooms": [
+          0,
+          1,
+          2
+        ],
+        "prices": [
+          33334,
+          33333,
+          33333
+        ],
+        "people": [
+          {
+            "room": 0,
+            "price": 33334,
+            "surplus": 6666,
+            "gains": [
+              0,
+              1,
+              -19999
+            ],
+            "envy": 1
+          },
+          {
+            "room": 1,
+            "price": 33333,
+            "surplus": 6667,
+            "gains": [
+              -20001,
+              0,
+              0
+            ],
+            "envy": 0
+          },
+          {
+            "room": 2,
+            "price": 33333,
+            "surplus": 6667,
+            "gains": [
+              -1,
+              -20000,
+              0
+            ],
+            "envy": 0
+          }
+        ],
+        "envy": 1,
+        "floor": 6666
+      }
+    ],
+    "relaxed": [
+      {
+        "rooms": [
+          0,
+          1,
+          2
+        ],
+        "prices": [
+          33333,
+          33334,
+          33333
+        ],
+        "people": [
+          {
+            "room": 0,
+            "price": 33333,
+            "surplus": 6667,
+            "gains": [
+              0,
+              -1,
+              -20000
+            ],
+            "envy": 0
+          },
+          {
+            "room": 1,
+            "price": 33334,
+            "surplus": 6666,
+            "gains": [
+              -19999,
+              0,
+              1
+            ],
+            "envy": 1
+          },
+          {
+            "room": 2,
+            "price": 33333,
+            "surplus": 6667,
+            "gains": [
+              0,
+              -20001,
+              0
+            ],
+            "envy": 0
+          }
+        ],
+        "envy": 1,
+        "floor": 6666
+      },
+      {
+        "rooms": [
+          0,
+          1,
+          2
+        ],
+        "prices": [
+          33334,
+          33333,
+          33333
+        ],
+        "people": [
+          {
+            "room": 0,
+            "price": 33334,
+            "surplus": 6666,
+            "gains": [
+              0,
+              1,
+              -19999
+            ],
+            "envy": 1
+          },
+          {
+            "room": 1,
+            "price": 33333,
+            "surplus": 6667,
+            "gains": [
+              -20001,
+              0,
+              0
+            ],
+            "envy": 0
+          },
+          {
+            "room": 2,
+            "price": 33333,
+            "surplus": 6667,
+            "gains": [
+              -1,
+              -20000,
+              0
+            ],
+            "envy": 0
+          }
+        ],
+        "envy": 1,
+        "floor": 6666
+      }
+    ],
+    "offers": []
+  }
+}

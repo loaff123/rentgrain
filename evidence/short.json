@@ -1,0 +1,44 @@
+{
+  "input": {
+    "rent": 100000,
+    "caps": [
+      48000,
+      49000
+    ],
+    "values": [
+      [
+        53000,
+        47000
+      ],
+      [
+        47500,
+        52500
+      ]
+    ]
+  },
+  "solution": {
+    "shortfall": 3000,
+    "envy": null,
+    "floor": null,
+    "choices": [],
+    "uplift": 1500,
+    "witness": {
+      "rooms": [
+        0,
+        1
+      ],
+      "prices": [
+        49500,
+        50500
+      ]
+    },
+    "continuousAtCaps": false,
+    "continuousWithoutCaps": true
+  },
+  "view": {
+    "index": 0,
+    "person": 0,
+    "cents": null,
+    "allocation": null
+  }
+}

@@ -1,0 +1,5 @@
+Local prefix /rentgrain/ 156.0.8078.79
+PASS 1366 900 languages, layout, keyboard, CSV, JSON, quotes, caps, recovery, 720 assignments, refresh
+PASS 390 844 languages, layout, keyboard, CSV, JSON, quotes, caps, recovery, 720 assignments, refresh
+PASS 320 720 languages, layout, keyboard, CSV, JSON, quotes, caps, recovery, 720 assignments, refresh
+PASS 768 1024 languages, layout, keyboard, CSV, JSON, quotes, caps, recovery, 720 assignments, refresh
